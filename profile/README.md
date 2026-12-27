@@ -10,7 +10,7 @@ Cloud Security · AI Security · DevSecOps · Detection Engineering · GRC Autom
 
 ## 🌐 About Secforge Labs Engineering
 
-Welcome to **SSecforge Labs Engineering** — an independent security engineering initiative focused on building practical security tools, automation frameworks and defensive engineering solutions for real-world security challenges.
+Welcome to **Secforge Labs Engineering** — an independent security engineering initiative focused on building practical security tools, automation frameworks and defensive engineering solutions for real-world security challenges.
 
 We believe cybersecurity should go beyond dashboards, checklists and theoretical controls.
 
