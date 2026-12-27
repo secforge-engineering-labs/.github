@@ -1,4 +1,4 @@
-**Contributing to SecForge Labs Engineering projects**
+**Contributing to SecForge Engineering Lab's Projects**
 
 Thank you for helping improve practical security engineering tooling.
 
