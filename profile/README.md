@@ -1,4 +1,4 @@
-# ⚒️ Secforge Labs Engineering
+# ⚒️ Secforge Engineering Labs
 
 ### Break assumptions. Build defences.
 
@@ -8,9 +8,9 @@ Cloud Security · AI Security · DevSecOps · Detection Engineering · GRC Autom
 
 ---
 
-## 🌐 About Secforge Labs Engineering
+## 🌐 About Secforge Engineering Labs
 
-Welcome to **Secforge Labs Engineering** — an independent security engineering initiative focused on building practical security tools, automation frameworks and defensive engineering solutions for real-world security challenges.
+Welcome to **Secforge Engineering Labs** — an independent security engineering initiative focused on building practical security tools, automation frameworks and defensive engineering solutions for real-world security challenges.
 
 We believe cybersecurity should go beyond dashboards, checklists and theoretical controls.
 
@@ -32,6 +32,7 @@ Our goal is to turn real-world security challenges into reusable, practical and 
 ### ☁️ Cloud & Infrastructure Security
 - AWS, Azure and GCP security assessments.
 - Multi-account cloud security posture assessment.
+- WAF Implementation & Assessment
 - Internet-facing asset and attack surface discovery.
 - Ingress and network exposure correlation.
 - IAM security, privilege analysis and configuration auditing.
@@ -189,7 +190,7 @@ Share Knowledge.
 
 ---
 
-### Secforge Labs Engineering
+### Secforge Engineering Labs
 
 **Break assumptions. Build defences.**
 
