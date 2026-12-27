@@ -1,4 +1,4 @@
-# ⚒️ Secforge Engineering Labs
+# ⚒️ SecForge Engineering Labs
 
 ### Break assumptions. Build defences.
 
@@ -8,9 +8,9 @@ Cloud Security · AI Security · DevSecOps · Detection Engineering · GRC Autom
 
 ---
 
-## 🌐 About Secforge Engineering Labs
+## 🌐 About SecForge Engineering Labs
 
-Welcome to **Secforge Engineering Labs** — an independent security engineering initiative focused on building practical security tools, automation frameworks and defensive engineering solutions for real-world security challenges.
+Welcome to **SecForge Engineering Labs** — an independent security engineering initiative focused on building practical security tools, automation frameworks and defensive engineering solutions for real-world security challenges.
 
 We believe cybersecurity should go beyond dashboards, checklists and theoretical controls.
 
@@ -190,7 +190,7 @@ Share Knowledge.
 
 ---
 
-### Secforge Engineering Labs
+### SecForge Engineering Labs
 
 **Break assumptions. Build defences.**
 
